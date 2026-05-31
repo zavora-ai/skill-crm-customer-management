@@ -1,48 +1,9 @@
 ---
 name: crm-customer-management
 description: Orchestrate CRM workflows across Salesforce, HubSpot, Zoho, and Pipedrive — customer 360 lookups, deal pipeline management, activity logging, and customer onboarding. Use when looking up a customer, checking deal status, logging a call or meeting, reviewing pipeline health, onboarding a new customer, finding stalled deals, or preparing for a customer meeting.
-version: "1.0.0"
 license: Apache-2.0
 compatibility: Requires mcp-crm server connected. Optional: mcp-email, mcp-calendar, mcp-slack for multi-MCP workflows.
-allowed-tools:
-  - search_contacts
-  - get_contact
-  - create_contact
-  - update_contact
-  - delete_contact
-  - list_companies
-  - get_company
-  - create_company
-  - update_company
-  - search_companies
-  - list_deals
-  - get_deal
-  - create_deal
-  - update_deal
-  - move_deal_stage
-  - search_deals
-  - delete_deal
-  - list_activities
-  - create_activity
-  - update_activity
-  - list_pipelines
-  - get_pipeline_summary
-  - list_notes
-  - create_note
-  - associate_contact_company
-  - associate_deal_contact
-  - list_deal_contacts
-tags:
-  - business
-  - crm
-  - sales
-  - customers
-  - pipeline
-  - deals
-references:
-  - references/tool-sequences.md
-  - references/cross-mcp-workflows.md
-  - references/examples.md
+allowed-tools: [search_contacts, get_contact, create_contact, update_contact, delete_contact, list_companies, get_company, create_company, update_company, search_companies, list_deals, get_deal, create_deal, update_deal, move_deal_stage, search_deals, delete_deal, list_activities, create_activity, update_activity, list_pipelines, get_pipeline_summary, list_notes, create_note, associate_contact_company, associate_deal_contact, list_deal_contacts]
 metadata:
   author: Zavora AI
   mcp-server: mcp-crm
